@@ -1,8 +1,8 @@
 # Open Source Audit - Sparsh Kumar Suman
 
 ## Student Details
-- **Name:** Sparsh Kumar Suman
-- **Roll Number:** 24BAI10205
+- **Name:** Aryan Patel
+- **Roll Number:** 24BAI10380
 - **Course:** Open Source Software
 - **Chosen Software:** Python
 
